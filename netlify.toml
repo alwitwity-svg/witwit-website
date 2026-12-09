@@ -1,0 +1,127 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/scripts/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en"
+  to = "/en/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/index.html"
+  to = "/en/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about.html"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog.html"
+  to = "/blog"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/about.html"
+  to = "/en/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/blog.html"
+  to = "/en/blog"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/posts/risala-ila-raes-al-wuzara.html"
+  to = "/en/posts/risala-ila-raes-al-wuzara"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/posts/risala-ila-raes-al-wuzara.html"
+  to = "/posts/risala-ila-raes-al-wuzara"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog"
+  to = "/blog.html"
+  status = 200
+
+[[redirects]]
+  from = "/en/about"
+  to = "/en/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/en/blog"
+  to = "/en/blog.html"
+  status = 200
+
+[[redirects]]
+  from = "/en/posts/risala-ila-raes-al-wuzara"
+  to = "/en/posts/risala-ila-raes-al-wuzara.html"
+  status = 200
+
+[[redirects]]
+  from = "/posts/risala-ila-raes-al-wuzara"
+  to = "/posts/risala-ila-raes-al-wuzara.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), geolocation=(), microphone=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/rss.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/rss-en.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
